@@ -18,4 +18,4 @@ PAGES
 
 Keep the included stylesheets, `trivia.js`, and `assets/` images in their relative locations. The Tableau graph, YouTube videos, Google Fonts, BYU logo, and outbound profile links are served by their public websites and need an internet connection.
 
-Scratch page URL after publishing: `https://strantz.github.io/is201finalprojectfinalversion/scratch.html`
+Scratch page URL after publishing: `https://strantz.github.io/is201finalprojectfinalversion2.1/scratch.html`
